@@ -1,0 +1,41 @@
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+
+# Vulnerability scan reports and exported JSON/SARIF artifacts
+*.json
+*.sarif
+reports/
+scan-output/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local logs and temporary files
+*.log
+*.tmp
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

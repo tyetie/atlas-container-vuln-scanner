@@ -1,0 +1,4 @@
+# Development, testing, and security linting dependencies.
+# Runtime execution of src/scanner.py uses only the Python standard library.
+pytest>=8.0.0
+bandit>=1.7.0
